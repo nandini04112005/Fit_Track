@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1029070121384",
+    "project_id": "fittrack-a4e67",
+    "storage_bucket": "fittrack-a4e67.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1029070121384:android:7640a52b005a466321959d",
+        "android_client_info": {
+          "package_name": "com.example.fitness_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1029070121384-7rgf0l1uldg54itokd32u5sg1dt8dr26.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fitness_app",
+            "certificate_hash": "bf60dcee232e959498aa781b4ed3bc58f13821ab"
+          }
+        },
+        {
+          "client_id": "1029070121384-lfee7f6lnudob2lp5q19ts7qg39jbjre.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxwbemM1bKpmgzMONOl2vSB3u5mMIdESc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1029070121384-lfee7f6lnudob2lp5q19ts7qg39jbjre.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1029070121384-afis7gc6fbvq9p14l67cjt06k9t6sffs.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fitnessApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

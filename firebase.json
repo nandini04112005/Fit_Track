@@ -1,0 +1,28 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "fittrack-a4e67",
+          "appId": "1:1029070121384:android:7640a52b005a466321959d",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "fittrack-a4e67",
+          "configurations": {
+            "android": "1:1029070121384:android:7640a52b005a466321959d",
+            "ios": "1:1029070121384:ios:6f2de5d3f48bc44021959d",
+            "macos": "1:1029070121384:ios:6f2de5d3f48bc44021959d",
+            "web": "1:1029070121384:web:ccec7de28ffccabf21959d",
+            "windows": "1:1029070121384:web:0cbec3fb470a40fb21959d"
+          }
+        }
+      }
+    }
+  }
+}
